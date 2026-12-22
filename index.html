@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Fitness</title>
+<meta name="description" content="A free workout and calorie log. Get a training plan from your body, goal and the weights you own, with exercise demos, an Indian food list and progress charts.">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My Fitness">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <a class="brand" href="#today" aria-label="My Fitness home"><span class="mark"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><rect x="2" y="9" width="3.5" height="6" rx="1.2"/><rect x="5.5" y="6.5" width="3.5" height="11" rx="1.4"/><rect x="9" y="11" width="6" height="2" rx="1"/><rect x="15" y="6.5" width="3.5" height="11" rx="1.4"/><rect x="18.5" y="9" width="3.5" height="6" rx="1.2"/></svg></span><span>My <b>Fitness</b></span></a>
+    <nav id="topnav" aria-label="Sections"></nav>
+    <a class="circle" href="#profile" aria-label="Profile and equipment">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    </a>
+  </header>
+  <div id="banner" role="status"></div>
+  <main id="view"></main>
+</div>
+<nav id="tabs" aria-label="Sections"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="vendor-supabase.js"></script>
+<script src="store.js"></script>
+<script src="exercises.js"></script>
+<script src="logic.js"></script>
+<script src="routines.js"></script>
+<script src="art.js"></script>
+<script src="demos.js"></script>
+<script src="demo.js"></script>
+<script src="foods.js"></script>
+<script src="core.js"></script>
+<script src="view-today.js"></script>
+<script src="view-train.js"></script>
+<script src="view-week.js"></script>
+<script src="view-food.js"></script>
+<script src="view-plan.js"></script>
+<script src="view-progress.js"></script>
+<script src="view-profile.js"></script>
+<script src="gate.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
